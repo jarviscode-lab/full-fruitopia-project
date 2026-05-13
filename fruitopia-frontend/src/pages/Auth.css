@@ -1,0 +1,109 @@
+/* styles signup and login pages */
+.auth-page {
+  min-height: calc(100vh - 64px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f0f9ee, #e4f0e0);
+  padding: 2rem 1rem;
+}
+
+.auth-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 2.5rem 2rem;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 4px 24px rgba(34, 80, 30, 0.1);
+  border: 1px solid #e8f0e5;
+}
+
+.auth-icon { font-size: 2.5rem; text-align: center; margin-bottom: 0.5rem; }
+
+.auth-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #1a4d1a;
+  text-align: center;
+  margin: 0 0 0.3rem;
+}
+
+.auth-sub {
+  font-size: 0.9rem;
+  color: #6a8c6a;
+  text-align: center;
+  margin: 0 0 1.75rem;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.field-label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #2d6a2d;
+  margin-bottom: 0.2rem;
+  display: block;
+}
+
+.field-input {
+  width: 100%;
+  padding: 0.6rem 0.9rem;
+  border: 1.5px solid #c8e6c4;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  margin-bottom: 0.75rem;
+  outline: none;
+  transition: border-color 0.2s;
+  box-sizing: border-box;
+}
+.field-input:focus { border-color: #2d6a2d; }
+
+.auth-btn {
+  width: 100%;
+  padding: 0.7rem;
+  background: #2d6a2d;
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  transition: background 0.2s;
+}
+.auth-btn:hover:not(:disabled) { background: #1a4d1a; }
+.auth-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.auth-error {
+  background: #fff0f0;
+  border: 1px solid #f5c0c0;
+  color: #c0392b;
+  border-radius: 8px;
+  padding: 0.6rem 0.9rem;
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
+
+.auth-success {
+  background: #f0faf0;
+  border: 1px solid #c8e6c4;
+  color: #2d6a2d;
+  border-radius: 8px;
+  padding: 0.6rem 0.9rem;
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
+
+.auth-switch {
+  text-align: center;
+  font-size: 0.875rem;
+  color: #6a8c6a;
+  margin: 1.25rem 0 0;
+}
+.auth-switch a { color: #2d6a2d; font-weight: 600; text-decoration: none; }
+.auth-switch a:hover { text-decoration: underline; }
